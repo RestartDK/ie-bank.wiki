@@ -275,13 +275,13 @@ Reference links:
 - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security
 -->
 
-1. **NFR-001: Authentication and Authorization**
+1. **NFR-001: System Performance**
 
-   - **Description**: The system must enforce secure authentication and authorization mechanisms for Azure App Service and Azure Database for PostgreSQL across all environments.
-   - **Security Controls**:
-     - **Development Environment**: Azure Active Directory (Azure AD) must be used for user authentication. Developers and admins should authenticate using Multi-Factor Authentication (MFA).
-     - **Testing/UAT Environment**: Role-based access control (RBAC) in Azure AD must be implemented to restrict access to the UAT environment. Only authorized users should access the UAT database.
-     - **Production Environment**: Azure AD with MFA must be enforced for all production access. Use RBAC to ensure that only authorized personnel can access sensitive resources such as the database and application services.
+   - **Description**: The system must ensure optimal performance under normal and peak usage conditions for concurrent users.
+   - **Performance Metrics**:
+     - **Development Environment**: The system must handle up to 10 concurrent users with a response time of less than 2 seconds for key operations (e.g., creating and editing accounts).
+     - **Testing/UAT Environment**: The system must handle up to 50 concurrent users with a response time of less than 2 seconds for key operations. Load testing must be conducted to simulate peak usage.
+     - **Production Environment**: The system must handle up to 100 concurrent users without exceeding a response time of 2 seconds for key operations. Monitoring tools must be in place to detect performance bottlenecks and automatically scale resources as needed.
 
 2. **NFR-002: Data Encryption**
 
