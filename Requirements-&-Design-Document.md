@@ -628,7 +628,7 @@ Reference links:
 
 ### Entity relationship diagram
 
-<!-- TODO: Add an entity relationship diagram that represents the data model of the system. -->
+<!-- TODO: Add an entity relationship diagram which represents the data model of the system. -->
 
 ![Data model design](https://github.com/restartdk/ie-bank/wiki/images/devops-data.png)
 
@@ -653,7 +653,7 @@ Reference links:
 - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/service-overview
 -->
 
-![Infrastructure architecture design](https://github.com/restartdk/ie-bank/wiki/images/devops-arc.png)
+![Infrastructure architecture design](https://github.com/restartdk/ie-bank/wiki/images/devops-arcs.png)
 
 ### GUI mockups
 
