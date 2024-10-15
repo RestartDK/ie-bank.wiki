@@ -122,147 +122,167 @@ The app will be open sourced so anyone who would like to use the code may do so 
 -->
 
 1. **FR-001: View Home Page**
+
    - **Description**: The system must display a home page when the user accesses the root URL.
    - **Inputs**: None (browser request to root URL).
    - **Validation**: N/A.
    - **Outputs**: Home page content with navigation links.
 
 2. **FR-002: Add Bank Account**
+
    - **Description**: Users must be able to create a new bank account by providing relevant details (name, currency, country).
    - **Inputs**: Manual data entry (account name, currency, country).
    - **Validation**: All fields are mandatory, country must be a valid ISO code.
    - **Outputs**: Confirmation of account creation or validation error.
 
 3. **FR-003: Edit Bank Account Details**
+
    - **Description**: Users must be able to edit an existing bank account's details.
    - **Inputs**: Manual data entry (account ID, new account details).
    - **Validation**: Account must exist; country must be valid.
    - **Outputs**: Confirmation of changes or error message.
 
 4. **FR-004: Delete Bank Account**
+
    - **Description**: Users must be able to delete an existing bank account.
    - **Inputs**: Account ID.
    - **Validation**: Account must exist.
    - **Outputs**: Confirmation of deletion or error message.
 
 5. **FR-005: View Bank Account Details**
+
    - **Description**: The system must allow users to view the details of their bank accounts.
    - **Inputs**: Account ID.
    - **Validation**: Account must exist.
    - **Outputs**: Display of account details (name, currency, country).
 
 6. **FR-006: Error Handling on Invalid Inputs**
+
    - **Description**: The system must provide descriptive error messages when users provide invalid inputs.
    - **Inputs**: Any field (account details, country code, etc.).
    - **Validation**: Input must match the required format.
    - **Outputs**: Error message explaining the issue.
 
 7. **FR-007: Account Country Validation**
+
    - **Description**: The system must validate that the account country field is filled with a valid ISO 3166-1 country code.
    - **Inputs**: Country field (manual entry).
    - **Validation**: Input must be a valid ISO country code.
    - **Outputs**: Error message on invalid input.
 
 8. **FR-008: View All Accounts**
+
    - **Description**: Users must be able to view a list of all created bank accounts.
    - **Inputs**: None.
    - **Validation**: N/A.
    - **Outputs**: A list of all accounts with basic details (name, country, currency).
 
 9. **FR-009: Filter Bank Accounts**
+
    - **Description**: Users must be able to filter bank accounts by specific criteria such as country or currency.
    - **Inputs**: Filter criteria (country, currency).
    - **Validation**: At least one valid filter must be applied.
    - **Outputs**: A list of filtered bank accounts.
 
 10. **FR-010: Sort Bank Accounts**
-   - **Description**: Users must be able to sort the list of bank accounts by different parameters (name, country, currency).
-   - **Inputs**: Sort criteria.
-   - **Validation**: Sort parameter must be valid.
-   - **Outputs**: A sorted list of bank accounts.
+
+- **Description**: Users must be able to sort the list of bank accounts by different parameters (name, country, currency).
+- **Inputs**: Sort criteria.
+- **Validation**: Sort parameter must be valid.
+- **Outputs**: A sorted list of bank accounts.
 
 11. **FR-011: Pagination of Bank Accounts**
-   - **Description**: The system must paginate the list of bank accounts if the number of accounts exceeds a certain limit.
-   - **Inputs**: Page number.
-   - **Validation**: N/A.
-   - **Outputs**: A paginated list of bank accounts.
+
+- **Description**: The system must paginate the list of bank accounts if the number of accounts exceeds a certain limit.
+- **Inputs**: Page number.
+- **Validation**: N/A.
+- **Outputs**: A paginated list of bank accounts.
 
 12. **FR-012: Account Search**
-   - **Description**: Users must be able to search for a specific bank account by name.
-   - **Inputs**: Search query.
-   - **Validation**: Search query must be a string.
-   - **Outputs**: List of matching accounts.
+
+- **Description**: Users must be able to search for a specific bank account by name.
+- **Inputs**: Search query.
+- **Validation**: Search query must be a string.
+- **Outputs**: List of matching accounts.
 
 13. **FR-013: Account Creation Confirmation**
-   - **Description**: The system must provide a confirmation message after successfully creating a new account.
-   - **Inputs**: Account details.
-   - **Validation**: Account must be created successfully.
-   - **Outputs**: A confirmation message.
+
+- **Description**: The system must provide a confirmation message after successfully creating a new account.
+- **Inputs**: Account details.
+- **Validation**: Account must be created successfully.
+- **Outputs**: A confirmation message.
 
 14. **FR-014: Account Deletion Confirmation**
-   - **Description**: The system must display a confirmation message when an account is successfully deleted.
-   - **Inputs**: Account ID.
-   - **Validation**: Account must exist and be deleted successfully.
-   - **Outputs**: Confirmation of deletion.
+
+- **Description**: The system must display a confirmation message when an account is successfully deleted.
+- **Inputs**: Account ID.
+- **Validation**: Account must exist and be deleted successfully.
+- **Outputs**: Confirmation of deletion.
 
 15. **FR-015: System Notifications for Invalid Operations**
-   - **Description**: The system must notify users if they attempt to perform an invalid operation (e.g., deleting a non-existent account).
-   - **Inputs**: Invalid operation attempt (e.g., invalid account ID).
-   - **Validation**: Operation must fail for a valid reason.
-   - **Outputs**: Error notification.
+
+- **Description**: The system must notify users if they attempt to perform an invalid operation (e.g., deleting a non-existent account).
+- **Inputs**: Invalid operation attempt (e.g., invalid account ID).
+- **Validation**: Operation must fail for a valid reason.
+- **Outputs**: Error notification.
 
 16. **FR-016: Responsive User Interface**
-   - **Description**: The system must provide a responsive user interface that adapts to different screen sizes (e.g., desktop, tablet, mobile).
-   - **Inputs**: N/A.
-   - **Validation**: User interface must adapt based on screen size.
-   - **Outputs**: Consistent and user-friendly UI across devices.
+
+- **Description**: The system must provide a responsive user interface that adapts to different screen sizes (e.g., desktop, tablet, mobile).
+- **Inputs**: N/A.
+- **Validation**: User interface must adapt based on screen size.
+- **Outputs**: Consistent and user-friendly UI across devices.
 
 17. **FR-017: Secure Data Handling**
-   - **Description**: The system must handle all account data securely, ensuring it is encrypted during transfer.
-   - **Inputs**: Account data.
-   - **Validation**: Data must be transferred using SSL/TLS.
-   - **Outputs**: Securely transmitted data.
+
+- **Description**: The system must handle all account data securely, ensuring it is encrypted during transfer.
+- **Inputs**: Account data.
+- **Validation**: Data must be transferred using SSL/TLS.
+- **Outputs**: Securely transmitted data.
 
 18. **FR-018: Data Validation on Account Fields**
-   - **Description**: The system must validate all user input when creating or editing accounts to ensure data integrity.
-   - **Inputs**: Account details.
-   - **Validation**: All fields must meet the required format (e.g., valid currency, valid name length).
-   - **Outputs**: Confirmation of valid input or error message.
+
+- **Description**: The system must validate all user input when creating or editing accounts to ensure data integrity.
+- **Inputs**: Account details.
+- **Validation**: All fields must meet the required format (e.g., valid currency, valid name length).
+- **Outputs**: Confirmation of valid input or error message.
 
 19. **FR-019: Edit Bank Account Confirmation**
-   - **Description**: The system must display a confirmation message after successfully editing a bank account.
-   - **Inputs**: Account ID, new account details.
-   - **Validation**: The account must be updated successfully.
-   - **Outputs**: A confirmation message.
+
+- **Description**: The system must display a confirmation message after successfully editing a bank account.
+- **Inputs**: Account ID, new account details.
+- **Validation**: The account must be updated successfully.
+- **Outputs**: A confirmation message.
 
 20. **FR-020: Empty State Display for No Accounts**
-   - **Description**: The system must display an empty state message when no bank accounts are present in the system.
-   - **Inputs**: N/A.
-   - **Validation**: N/A.
-   - **Outputs**: An empty state message (e.g., "No accounts available").
 
-| **Requirement ID** | **Description**                                             | **Inputs**                       | **Validation**                                 | **Outputs**                                  |
-|-------------------|-------------------------------------------------------------|----------------------------------|------------------------------------------------|----------------------------------------------|
-| **FR-001**        | View Home Page                                               | None                             | N/A                                            | Home page content with navigation links      |
-| **FR-002**        | Add Bank Account                                             | Account name, currency, country  | All fields are mandatory, valid ISO country    | Confirmation of account creation or error    |
-| **FR-003**        | Edit Bank Account Details                                    | Account ID, new account details  | Account must exist, valid country              | Confirmation of changes or error message     |
-| **FR-004**        | Delete Bank Account                                          | Account ID                       | Account must exist                            | Confirmation of deletion or error message    |
-| **FR-005**        | View Bank Account Details                                    | Account ID                       | Account must exist                            | Display of account details                   |
-| **FR-006**        | Error Handling on Invalid Inputs                             | Any field (e.g., account details)| Input must match the required format           | Error message explaining the issue           |
-| **FR-007**        | Account Country Validation                                   | Country field (manual entry)     | Valid ISO country code                        | Error message on invalid input               |
-| **FR-008**        | View All Accounts                                            | None                             | N/A                                            | List of all accounts with basic details      |
-| **FR-009**        | Filter Bank Accounts                                         | Filter criteria (country, currency) | At least one valid filter must be applied      | List of filtered bank accounts               |
-| **FR-010**        | Sort Bank Accounts                                           | Sort criteria                    | Sort parameter must be valid                  | Sorted list of bank accounts                 |
-| **FR-011**        | Pagination of Bank Accounts                                  | Page number                      | N/A                                            | Paginated list of bank accounts              |
-| **FR-012**        | Account Search                                               | Search query                     | Search query must be a string                 | List of matching accounts                    |
-| **FR-013**        | Account Creation Confirmation                                | Account details                  | Account must be created successfully          | Confirmation message                         |
-| **FR-014**        | Account Deletion Confirmation                                | Account ID                       | Account must be deleted successfully          | Confirmation of deletion                     |
-| **FR-015**        | System Notifications for Invalid Operations                  | Invalid operation attempt        | Operation must fail for a valid reason        | Error notification                           |
-| **FR-016**        | Responsive User Interface                                    | N/A                              | User interface must adapt based on screen size | Consistent UI across devices                 |
-| **FR-017**        | Secure Data Handling                                         | Account data                     | Data must be transferred using SSL/TLS        | Securely transmitted data                    |
-| **FR-018**        | Data Validation on Account Fields                            | Account details                  | All fields must meet the required format      | Confirmation of valid input or error message |
-| **FR-019**        | Edit Bank Account Confirmation                               | Account ID, new account details  | Account must be updated successfully          | Confirmation message                         |
-| **FR-020**        | Empty State Display for No Accounts                          | N/A                              | N/A                                            | Empty state message (e.g., "No accounts available") |
+- **Description**: The system must display an empty state message when no bank accounts are present in the system.
+- **Inputs**: N/A.
+- **Validation**: N/A.
+- **Outputs**: An empty state message (e.g., "No accounts available").
+
+| **Requirement ID** | **Description**                             | **Inputs**                          | **Validation**                                 | **Outputs**                                         |
+| ------------------ | ------------------------------------------- | ----------------------------------- | ---------------------------------------------- | --------------------------------------------------- |
+| **FR-001**         | View Home Page                              | None                                | N/A                                            | Home page content with navigation links             |
+| **FR-002**         | Add Bank Account                            | Account name, currency, country     | All fields are mandatory, valid ISO country    | Confirmation of account creation or error           |
+| **FR-003**         | Edit Bank Account Details                   | Account ID, new account details     | Account must exist, valid country              | Confirmation of changes or error message            |
+| **FR-004**         | Delete Bank Account                         | Account ID                          | Account must exist                             | Confirmation of deletion or error message           |
+| **FR-005**         | View Bank Account Details                   | Account ID                          | Account must exist                             | Display of account details                          |
+| **FR-006**         | Error Handling on Invalid Inputs            | Any field (e.g., account details)   | Input must match the required format           | Error message explaining the issue                  |
+| **FR-007**         | Account Country Validation                  | Country field (manual entry)        | Valid ISO country code                         | Error message on invalid input                      |
+| **FR-008**         | View All Accounts                           | None                                | N/A                                            | List of all accounts with basic details             |
+| **FR-009**         | Filter Bank Accounts                        | Filter criteria (country, currency) | At least one valid filter must be applied      | List of filtered bank accounts                      |
+| **FR-010**         | Sort Bank Accounts                          | Sort criteria                       | Sort parameter must be valid                   | Sorted list of bank accounts                        |
+| **FR-011**         | Pagination of Bank Accounts                 | Page number                         | N/A                                            | Paginated list of bank accounts                     |
+| **FR-012**         | Account Search                              | Search query                        | Search query must be a string                  | List of matching accounts                           |
+| **FR-013**         | Account Creation Confirmation               | Account details                     | Account must be created successfully           | Confirmation message                                |
+| **FR-014**         | Account Deletion Confirmation               | Account ID                          | Account must be deleted successfully           | Confirmation of deletion                            |
+| **FR-015**         | System Notifications for Invalid Operations | Invalid operation attempt           | Operation must fail for a valid reason         | Error notification                                  |
+| **FR-016**         | Responsive User Interface                   | N/A                                 | User interface must adapt based on screen size | Consistent UI across devices                        |
+| **FR-017**         | Secure Data Handling                        | Account data                        | Data must be transferred using SSL/TLS         | Securely transmitted data                           |
+| **FR-018**         | Data Validation on Account Fields           | Account details                     | All fields must meet the required format       | Confirmation of valid input or error message        |
+| **FR-019**         | Edit Bank Account Confirmation              | Account ID, new account details     | Account must be updated successfully           | Confirmation message                                |
+| **FR-020**         | Empty State Display for No Accounts         | N/A                                 | N/A                                            | Empty state message (e.g., "No accounts available") |
 
 ### Non-functional requirements
 
@@ -641,6 +661,8 @@ Reference links:
 
 There should be a mockup for every different view in the application
 -->
+
+![Devops GUI](https://github.com/restartdk/ie-bank/wiki/images/devops.svg)
 
 ### Environments design
 
